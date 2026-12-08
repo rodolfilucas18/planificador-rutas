@@ -1,0 +1,38 @@
+╔════════════════════════════════════════╗
+║         REPORTE DE RUTA                ║
+╚════════════════════════════════════════╝
+
+Fecha: 2026-12-01
+Total de destinos: 6
+
+DESTINOS:
+─────────────────────────────────────────
+1. Buenos Aires
+   Coordenadas: -34.6, -58.4
+   Maps: https://www.google.com/maps?q=-34.6,-58.4
+
+2. Córdoba
+   Coordenadas: -31.4, -64.2
+   Maps: https://www.google.com/maps?q=-31.4,-64.2
+
+3. Mendoza
+   Coordenadas: -32.9, -68.8
+   Maps: https://www.google.com/maps?q=-32.9,-68.8
+
+4. Salta
+   Coordenadas: -24.8, -65.4
+   Maps: https://www.google.com/maps?q=-24.8,-65.4
+
+5. Rosario
+   Coordenadas: -32.9, -60.7
+   Maps: https://www.google.com/maps?q=-32.9,-60.7
+
+6. Neuquén
+   Coordenadas: -38.95, -68.06
+   Maps: https://www.google.com/maps?q=-38.95,-68.06
+
+ESTADÍSTICAS:
+─────────────────────────────────────────
+Distancia total: ~4344.5 km
+Ciudad más al norte: Salta
+Ciudad más al sur: Neuquén
